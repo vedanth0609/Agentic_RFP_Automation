@@ -1,0 +1,8 @@
+Project: Residential Electrical Wiring
+Product: Copper Armoured Cable
+Voltage: 230V
+Size: 10sqmm
+Insulation: XLPE
+Quantity: 1000
+Tests: Voltage_Test, Fire_Test, Insulation_Test
+

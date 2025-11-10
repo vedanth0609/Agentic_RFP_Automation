@@ -1,0 +1,9 @@
+SKU_ID,Cable_Type,Voltage,Size,Insulation,Price_per_meter
+SKU101,Copper Armoured,230V,10sqmm,XLPE,150
+SKU102,Aluminium,230V,10sqmm,PVC,120
+SKU103,Copper,110V,10sqmm,XLPE,100
+SKU104,Aluminium Armoured,230V,16sqmm,XLPE,170
+SKU105,Copper Flexible,230V,4sqmm,PVC,90
+SKU106,Aluminium Flexible,110V,6sqmm,XLPE,85
+SKU107,Copper Heavy Duty,415V,25sqmm,XLPE,300
+SKU108,Aluminium Heavy Duty,415V,25sqmm,XLPE,260

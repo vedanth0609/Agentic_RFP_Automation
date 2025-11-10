@@ -1,0 +1,10 @@
+Test_Type,Cost
+Voltage_Test,1000
+Fire_Test,1500
+Insulation_Test,800
+Durability_Test,1200
+UV_Exposure_Test,900
+Thermal_Resistance_Test,1100
+Waterproofing_Test,950
+Tensile_Strength_Test,1300
+
